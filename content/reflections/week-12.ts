@@ -9,6 +9,7 @@ const week12: Reflection = {
   excerpt: "I wrote down my weekly goals, but I kept tomorrow's smaller tasks in my head. Being sick made it easier to see which parts of that routine worked and which part I want to change.",
   tags: ["time management", "grad applications", "research"],
   keyLearningMoments: [
+    "AI 285 didn't meet this week, so I used my ENGR 405 time management reflection for this entry. One part of AI 285 I could still practice was checking whether an AI summary of my week matched what I actually did.",
     "I wrote down my weekly goals, but I kept the next day's tasks in my head. The goals were finishing my PhD and master's applications and getting my recommendation letters in, while still keeping up with research. For ENGR 405, I looked at eight time management suggestions from our textbook (Gido et al., 2018, pp. 391–393). Getting sick gave me a pretty good test of which habits I could actually keep up.",
     "Most of the things that helped were things I already do. I usually started the day with an application because that was my most important task, and I kept focus mode on. What stood out was the difference between knowing my big goal and remembering the small things I needed to do the next day. I had the first one on paper. I was relying on my memory for the second.",
   ],
